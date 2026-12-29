@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img width="100%" src="assets/header-light.svg" alt="FoxyClauss, Java backend developer, open to internship in Warsaw">
+  <img width="100%" src="assets/header-light.svg" alt="Arsen Medvid, Java backend developer, open to internship in Warsaw">
 </picture>
 
-# FoxyClauss — Java developer
+# Arsen Medvid — Java developer
 
 A one-page animated CV of a student Java backend developer looking for an internship in Warsaw. Built with plain HTML, CSS and JavaScript.
 
