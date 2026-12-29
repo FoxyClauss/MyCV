@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FoxyClauss, Java developer</title>
+<meta name="claude:search" content="Animated one-page CV of a student Java developer looking for an internship. A block-built tree assembles on screen and grows through three levels when the visitor adds toys, followed by projects, skills and contacts.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="hero">
+  <div>
+    <h1>Foxy<wbr>Clauss</h1>
+    <p>Java backend developer in the making. I’m a university student in Poland who writes Minecraft server plugins, and I’m looking for an internship in Warsaw.</p>
+    <a class="btn" href="#work">See my project</a>
+    <a class="btn" href="https://t.me/foxyclauss" target="_blank" rel="noopener">Message me on Telegram</a>
+  </div>
+  <div class="scene">
+    <div id="tree" role="img" aria-label="A tree built from blocks"></div>
+    <label for="fill">Decorate the tree</label>
+    <input type="range" id="fill" min="0" max="100" value="0">
+    <p id="status" aria-live="polite">Decorated 0%</p>
+    <button class="btn" id="add">Play again</button>
+  </div>
+</div>
+
+<section id="work" class="r">
+  <h2>XmasGames, a Minecraft plugin</h2>
+  <p>Game modes for a New Year 2026 server event, built with Java, Paper API 1.21.1, WorldEdit and Gradle.</p>
+  <ul>
+    <li>A team mode where players carry toys to a tree that grows through 3 levels, like the one at the top of this page.</li>
+    <li>A Hunger Games mode with regular and premium loot chests.</li>
+    <li>Chest coordinates stored in JSON files.</li>
+    <li>All commands grouped under <code>/xmas</code>.</li>
+  </ul>
+</section>
+
+<section class="r">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>I work with</h3><ul class="tags">
+      <li><a href="https://www.java.com/" target="_blank" rel="noopener">Java</a></li>
+      <li><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener">Spring Boot</a></li>
+      <li><a href="https://gradle.org/" target="_blank" rel="noopener">Gradle</a></li>
+      <li><a href="https://git-scm.com/" target="_blank" rel="noopener">Git</a></li>
+      <li><a href="https://www.jetbrains.com/idea/" target="_blank" rel="noopener">IntelliJ IDEA</a></li>
+    </ul></div>
+    <div><h3>I’m learning</h3><ul class="tags">
+      <li><a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener">SQL</a></li>
+      <li><a href="https://www.postgresql.org/" target="_blank" rel="noopener">PostgreSQL</a></li>
+      <li><a href="https://spring.io/projects/spring-data-jpa" target="_blank" rel="noopener">Spring Data JPA</a></li>
+      <li><a href="https://linux.org/" target="_blank" rel="noopener">Linux</a></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="r">
+  <h2>Education and languages</h2>
+  <p>Vistula University student, currently in the 3rd semester.</p>
+  <p>Polish B2 and English B1.</p>
+</section>
+
+<section class="r">
+  <h2>Let’s talk about an internship</h2>
+  <a class="btn" href="https://t.me/foxyclauss" target="_blank" rel="noopener">Telegram</a>
+  <a class="btn" href="https://github.com/FoxyClauss" target="_blank" rel="noopener">GitHub</a>
+</section>
+</main>
+</body>
+<script src="script.js"></script>
+</html>
